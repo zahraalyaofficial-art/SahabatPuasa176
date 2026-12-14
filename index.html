@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sahabat Puasa — website edukasi Islami tentang ibadah puasa: pengertian, jenis puasa, kalender puasa Hijriah, catatan qadha, dalil, niat dan doa, kuis, serta pengingat.">
+  <meta name="theme-color" content="#0d3d2d">
+  <title>Sahabat Puasa — Kenali Puasa, Raih Keberkahan</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Marcellus&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <!-- ================= HEADER & NAVIGASI ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand" data-route="beranda" aria-label="Sahabat Puasa, ke beranda">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M15.5 3.5a8.5 8.5 0 1 0 5 15.4A7 7 0 1 1 15.5 3.5Z" fill="#d6b56d"/><path d="m18 6 .6 1.4L20 8l-1.4.6L18 10l-.6-1.4L16 8l1.4-.6L18 6Z" fill="#f8f5ed"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">SAHABAT PUASA</span>
+          <span class="brand-tag">Kenali Puasa, Raih Keberkahan</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Buka menu navigasi">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#beranda" data-route="beranda"><i data-lucide="home"></i>Beranda</a></li>
+          <li><a class="nav-link" href="#mengenal" data-route="mengenal"><i data-lucide="book-open"></i>Mengenal Puasa</a></li>
+          <li><a class="nav-link" href="#jenis" data-route="jenis"><i data-lucide="layers"></i>Jenis Puasa</a></li>
+          <li><a class="nav-link" href="#kalender" data-route="kalender"><i data-lucide="calendar-days"></i>Kalender</a></li>
+          <li><a class="nav-link" href="#catatan" data-route="catatan"><i data-lucide="notebook-pen"></i>Catatan Qadha</a></li>
+          <li><a class="nav-link" href="#dalil" data-route="dalil"><i data-lucide="book-marked"></i>Dalil</a></li>
+          <li><a class="nav-link" href="#niat" data-route="niat"><i data-lucide="hand-heart"></i>Niat &amp; Doa</a></li>
+          <li><a class="nav-link" href="#sunnah" data-route="sunnah"><i data-lucide="sparkles"></i>Sunnah &amp; Tips</a></li>
+          <li><a class="nav-link" href="#motivasi" data-route="motivasi"><i data-lucide="sun"></i>Motivasi</a></li>
+          <li><a class="nav-link" href="#kuis" data-route="kuis"><i data-lucide="circle-help"></i>Kuis &amp; FAQ</a></li>
+          <li><a class="nav-link" href="#pengingat" data-route="pengingat"><i data-lucide="bell"></i>Pengingat</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= BERANDA ================= -->
+    <section class="page" id="beranda" aria-labelledby="homeTitle">
+      <div class="hero">
+        <div class="media hero-bg" aria-hidden="true">
+          <img src="./images/hero-masjid.jpg" alt="" data-fallback>
+        </div>
+        <div class="container">
+          <div class="mihrab">
+            <svg class="hero-crescent" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15.5 3.5a8.5 8.5 0 1 0 5 15.4A7 7 0 1 1 15.5 3.5Z"/></svg>
+            <p class="eyebrow reveal reveal-1">Edukasi Ibadah Puasa</p>
+            <h1 id="homeTitle" class="reveal reveal-1">Selamat Datang di Sahabat Puasa</h1>
+            <p class="hero-sub reveal reveal-2">Kenali Puasa, Raih Keberkahan</p>
+            <p class="hero-desc reveal reveal-3">Puasa bukan sekadar menahan lapar dan haus, tetapi juga menjadi salah satu bentuk ketaatan kepada Allah SWT. Melalui Sahabat Puasa, mari mengenal lebih dalam tentang ibadah puasa, memahami jenis-jenisnya, mengetahui jadwal puasa, serta membangun kebiasaan beribadah dengan lebih baik.</p>
+            <div class="hero-actions reveal reveal-4">
+              <a href="#mengenal" class="btn btn-gold" data-route="mengenal"><i data-lucide="book-open"></i>Pelajari Puasa</a>
+              <a href="#kalender" class="btn btn-ghost-light" data-route="kalender"><i data-lucide="calendar-days"></i>Lihat Kalender</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container dashboard">
+        <div class="grid grid-4">
+          <article class="card today-card">
+            <span class="today-label"><i data-lucide="calendar"></i>Masehi</span>
+            <p class="today-value" id="todayGregorian">—</p>
+            <p class="today-small">Mengikuti tanggal di perangkat Anda.</p>
+          </article>
+          <article class="card today-card">
+            <span class="today-label"><i data-lucide="moon"></i>Hijriah</span>
+            <p class="today-value" id="todayHijri">—</p>
+            <p class="today-small" id="todayHijriMethod">Metode perhitungan</p>
+          </article>
+          <article class="card today-card">
+            <span class="today-label"><i data-lucide="utensils-crossed"></i>Puasa Hari Ini</span>
+            <div class="card-meta" id="todayFasting"></div>
+            <p class="today-small" id="todayFastingDesc"></p>
+          </article>
+          <article class="card today-card">
+            <span class="today-label"><i data-lucide="hourglass"></i><span id="countdownTitle">Menuju Ramadan</span></span>
+            <div class="countdown" id="countdownBox" aria-live="off">
+              <div><strong id="cdDays">0</strong><span>Hari</span></div>
+              <div><strong id="cdHours">00</strong><span>Jam</span></div>
+              <div><strong id="cdMins">00</strong><span>Menit</span></div>
+              <div><strong id="cdSecs">00</strong><span>Detik</span></div>
+            </div>
+            <p class="today-small" id="countdownNote"></p>
+          </article>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="section">
+          <div class="feature-band">
+            <article class="card card-static ayah-card">
+              <span class="eyebrow">Ayat Pilihan</span>
+              <h2 class="sr-only">Ayat Al-Qur'an tentang puasa</h2>
+              <h3>QS. Al-Baqarah: 183</h3>
+              <p class="arabic" lang="ar">يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ</p>
+              <p>&ldquo;Wahai orang-orang yang beriman, diwajibkan atas kamu berpuasa sebagaimana diwajibkan atas orang-orang sebelum kamu agar kamu bertakwa.&rdquo;</p>
+              <p class="source"><strong>Sumber:</strong> Al-Qur&apos;an dan Terjemahannya, Kementerian Agama RI.</p>
+            </article>
+            <article class="card card-static motivation-mini">
+              <span class="eyebrow" style="color: var(--gold-deep)"><i data-lucide="sun"></i>Motivasi Harian</span>
+              <h2 class="sr-only">Motivasi hari ini</h2>
+              <blockquote id="homeMotivation">—</blockquote>
+              <p class="muted">Kalimat renungan dari tim Sahabat Puasa, berganti otomatis setiap hari.</p>
+              <div class="row">
+                <button type="button" class="btn btn-outline btn-sm" id="homeCopyMotivation"><i data-lucide="copy"></i>Salin</button>
+                <a href="#motivasi" class="btn btn-primary btn-sm" data-route="motivasi">Motivasi lainnya<i data-lucide="arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-head">
+            <span class="eyebrow">Jelajahi</span>
+            <h2>Ringkasan Menu</h2>
+            <p>Semua yang Anda butuhkan untuk memahami dan menjalankan ibadah puasa, dalam satu tempat.</p>
+          </div>
+          <div class="grid grid-4">
+            <a href="#mengenal" class="card menu-card" data-route="mengenal"><span class="icon-medal"><i data-lucide="book-open"></i></span><h3>Mengenal Puasa</h3><p>Pengertian, tujuan, rukun, syarat, dan pembatal puasa.</p><span class="go">Buka<i data-lucide="arrow-right"></i></span></a>
+            <a href="#jenis" class="card menu-card" data-route="jenis"><span class="icon-medal"><i data-lucide="layers"></i></span><h3>Jenis Puasa</h3><p>Puasa wajib, sunnah, haram, dan makruh beserta waktunya.</p><span class="go">Buka<i data-lucide="arrow-right"></i></span></a>
+            <a href="#kalender" class="card menu-card" data-route="kalender"><span class="icon-medal is-gold"><i data-lucide="calendar-days"></i></span><h3>Kalender Puasa</h3><p>Kalender Masehi–Hijriah interaktif dengan penanda puasa.</p><span class="go">Buka<i data-lucide="arrow-right"></i></span></a>
+            <a href="#catatan" class="card menu-card" data-route="catatan"><span class="icon-medal"><i data-lucide="notebook-pen"></i></span><h3>Catatan Qadha</h3><p>Catat utang puasa, jadwal qadha, dan progres penggantian.</p><span class="go">Buka<i data-lucide="arrow-right"></i></span></a>
+            <a href="#dalil" class="card menu-card" data-route="dalil"><span class="icon-medal"><i data-lucide="book-marked"></i></span><h3>Al-Qur&apos;an &amp; Hadis</h3><p>Ayat dan hadis tentang puasa lengkap dengan sumbernya.</p><span class="go">Buka<i data-lucide="arrow-right"></i></span></a>
+            <a href="#niat" class="card menu-card" data-route="niat"><span class="icon-medal"><i data-lucide="hand-heart"></i></span><h3>Niat &amp; Doa</h3><p>Lafaz niat dan doa berbuka yang bisa disalin.</p><span class="go">Buka<i data-lucide="arrow-right"></i></span></a>
+            <a href="#kuis" class="card menu-card" data-route="kuis"><span class="icon-medal"><i data-lucide="circle-help"></i></span><h3>Kuis &amp; FAQ</h3><p>Uji pemahaman dan temukan jawaban pertanyaan umum.</p><span class="go">Buka<i data-lucide="arrow-right"></i></span></a>
+            <a href="#pengingat" class="card menu-card" data-route="pengingat"><span class="icon-medal"><i data-lucide="bell"></i></span><h3>Pengingat</h3><p>Pengingat sahur, berbuka, dan hari-hari puasa sunnah.</p><span class="go">Buka<i data-lucide="arrow-right"></i></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MENU 1: MENGENAL PUASA ================= -->
+    <section class="page" id="mengenal" aria-labelledby="mengenalTitle">
+      <header class="page-hero">
+        <div class="container">
+          <span class="eyebrow"><i data-lucide="book-open"></i>Menu 1</span>
+          <h1 id="mengenalTitle">Mengenal Puasa</h1>
+          <p>Memahami makna, tujuan, rukun, syarat, dan hal-hal yang membatalkan ibadah puasa.</p>
+        </div>
+      </header>
+      <div class="container">
+        <div class="section intro-split">
+          <article class="card card-static definition">
+            <span class="icon-medal is-gold"><i data-lucide="quote"></i></span>
+            <h2>Pengertian Puasa</h2>
+            <p>Puasa dalam bahasa Arab disebut <strong>Shaum</strong> atau <strong>Shiyam</strong> (<span lang="ar" class="arabic" style="font-size:1.25rem; display:inline">الصَّوْمُ / الصِّيَامُ</span>), yang berarti <em>menahan diri</em>.</p>
+            <p>Menurut istilah syariat Islam, puasa adalah ibadah dengan menahan diri dari segala sesuatu yang membatalkan puasa, mulai dari terbit fajar hingga terbenam matahari, disertai niat karena Allah SWT dan memenuhi ketentuan yang telah ditetapkan dalam agama Islam.</p>
+            <p class="source"><strong>Rujukan:</strong> QS. Al-Baqarah: 183 &amp; 187; materi fikih puasa Kementerian Agama RI dan NU Online.</p>
+          </article>
+          <div class="media">
+            <img src="./images/quran.jpg" alt="Mushaf Al-Qur'an terbuka di atas rehal kayu dengan tasbih" data-fallback loading="lazy">
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-head">
+            <span class="eyebrow">Hikmah</span>
+            <h2>Tujuan Puasa</h2>
+          </div>
+          <div class="grid grid-3">
+            <article class="card"><span class="icon-medal"><i data-lucide="shield-check"></i></span><h3>Ketakwaan</h3><p>Meningkatkan ketakwaan kepada Allah SWT, sebagaimana tujuan puasa dalam QS. Al-Baqarah: 183.</p></article>
+            <article class="card"><span class="icon-medal"><i data-lucide="heart-handshake"></i></span><h3>Sabar &amp; Ikhlas</h3><p>Melatih kesabaran dan keikhlasan dalam menjalankan perintah Allah.</p></article>
+            <article class="card"><span class="icon-medal"><i data-lucide="flame"></i></span><h3>Mengendalikan Diri</h3><p>Mengendalikan hawa nafsu dan emosi, termasuk menjaga lisan dan perbuatan.</p></article>
+            <article class="card"><span class="icon-medal"><i data-lucide="sprout"></i></span><h3>Bersyukur</h3><p>Membiasakan diri untuk bersyukur atas nikmat makan, minum, dan kesehatan.</p></article>
+            <article class="card"><span class="icon-medal"><i data-lucide="users"></i></span><h3>Peduli Sesama</h3><p>Menumbuhkan rasa kepedulian terhadap sesama, terutama yang kekurangan.</p></article>
+            <article class="card"><span class="icon-medal"><i data-lucide="clock"></i></span><h3>Disiplin</h3><p>Melatih kedisiplinan dalam beribadah melalui waktu sahur, imsak, dan berbuka.</p></article>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="grid grid-2">
+            <article class="card card-static">
+              <span class="icon-medal is-gold"><i data-lucide="key-round"></i></span>
+              <h2>Rukun Puasa</h2>
+              <ul class="check-list">
+                <li><span><strong>Niat.</strong> Untuk puasa wajib, menurut mazhab Syafi&apos;i niat dilakukan pada malam hari sebelum fajar.</span></li>
+                <li><span><strong>Menahan diri</strong> dari hal-hal yang membatalkan puasa sejak terbit fajar hingga terbenam matahari.</span></li>
+              </ul>
+            </article>
+            <article class="card card-static">
+              <span class="icon-medal"><i data-lucide="user-check"></i></span>
+              <h2>Syarat Wajib Puasa</h2>
+              <ul class="check-list">
+                <li>Islam.</li>
+                <li>Balig.</li>
+                <li>Berakal.</li>
+                <li>Mampu menjalankan puasa.</li>
+                <li>Tidak sedang mengalami penghalang kewajiban puasa menurut syariat.</li>
+              </ul>
+            </article>
+            <article class="card card-static">
+              <span class="icon-medal"><i data-lucide="badge-check"></i></span>
+              <h2>Syarat Sah Puasa</h2>
+              <ul class="check-list">
+                <li>Islam.</li>
+                <li>Mumayiz (mampu membedakan baik dan buruk).</li>
+                <li>Suci dari haid dan nifas.</li>
+                <li>Dilaksanakan pada waktu yang diperbolehkan untuk berpuasa.</li>
+              </ul>
+            </article>
+            <article class="card card-static">
+              <span class="icon-medal is-haram"><i data-lucide="ban"></i></span>
+              <h2>Hal-hal yang Membatalkan Puasa</h2>
+              <ul class="check-list">
+                <li>Makan dan minum dengan sengaja.</li>
+                <li>Muntah dengan sengaja (HR. Abu Dawud no. 2380; At-Tirmidzi no. 720).</li>
+                <li>Hubungan suami istri pada siang hari Ramadan.</li>
+                <li>Mengalami haid atau nifas.</li>
+                <li>Murtad (keluar dari Islam).</li>
+              </ul>
+              <p class="source"><strong>Catatan:</strong> Makan atau minum karena lupa tidak membatalkan puasa (HR. Bukhari no. 1933; Muslim no. 1155).</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MENU 2: JENIS PUASA ================= -->
+    <section class="page" id="jenis" aria-labelledby="jenisTitle">
+      <header class="page-hero">
+        <div class="container">
+          <span class="eyebrow"><i data-lucide="layers"></i>Menu 2</span>
+          <h1 id="jenisTitle">Jenis-Jenis Puasa</h1>
+          <p>Puasa dalam Islam terbagi menjadi puasa wajib, sunnah, serta puasa yang diharamkan dan makruh.</p>
+        </div>
+      </header>
+      <div class="container">
+        <div class="tabs" role="tablist" aria-label="Kategori puasa">
+          <button type="button" class="tab-btn" role="tab" id="tab-wajib" aria-selected="true" aria-controls="panel-wajib"><i data-lucide="shield"></i>Puasa Wajib</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-sunnah" aria-selected="false" aria-controls="panel-sunnah" tabindex="-1"><i data-lucide="star"></i>Puasa Sunnah</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-haram" aria-selected="false" aria-controls="panel-haram" tabindex="-1"><i data-lucide="ban"></i>Haram &amp; Makruh</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-tabel" aria-selected="false" aria-controls="panel-tabel" tabindex="-1"><i data-lucide="table"></i>Perbandingan</button>
+        </div>
+
+        <!-- Puasa wajib -->
+        <div class="tab-panel" id="panel-wajib" role="tabpanel" aria-labelledby="tab-wajib">
+          <div class="grid grid-2">
+            <article class="card">
+              <span class="icon-medal is-wajib"><i data-lucide="moon-star"></i></span>
+              <div class="card-meta"><span class="badge badge-wajib">Wajib</span></div>
+              <h3>Puasa Ramadan</h3>
+              <p>Puasa selama satu bulan penuh pada bulan Ramadan, rukun Islam yang keempat.</p>
+              <dl class="meta-list">
+                <div><dt>Hukum</dt><dd>Wajib (fardhu &apos;ain) bagi setiap muslim yang memenuhi syarat.</dd></div>
+                <div><dt>Waktu</dt><dd>1–29/30 Ramadan, dari terbit fajar hingga terbenam matahari.</dd></div>
+                <div><dt>Penjelasan</dt><dd>Diwajibkan melalui QS. Al-Baqarah: 183–185. Orang sakit atau musafir boleh tidak berpuasa dan wajib menggantinya di hari lain.</dd></div>
+              </dl>
+            </article>
+            <article class="card">
+              <span class="icon-medal is-wajib"><i data-lucide="rotate-ccw"></i></span>
+              <div class="card-meta"><span class="badge badge-wajib">Wajib</span></div>
+              <h3>Puasa Qadha</h3>
+              <p>Puasa untuk mengganti puasa Ramadan yang ditinggalkan karena uzur, seperti sakit, safar, haid, atau nifas.</p>
+              <dl class="meta-list">
+                <div><dt>Hukum</dt><dd>Wajib, sejumlah hari yang ditinggalkan.</dd></div>
+                <div><dt>Waktu</dt><dd>Di luar Ramadan dan hari yang diharamkan, sebaiknya sebelum Ramadan berikutnya.</dd></div>
+                <div><dt>Penjelasan</dt><dd>Dasarnya QS. Al-Baqarah: 184. Aisyah r.a. biasa mengqadha puasa Ramadan pada bulan Sya&apos;ban (HR. Bukhari no. 1950; Muslim no. 1146).</dd></div>
+              </dl>
+            </article>
+            <article class="card">
+              <span class="icon-medal is-wajib"><i data-lucide="handshake"></i></span>
+              <div class="card-meta"><span class="badge badge-wajib">Wajib</span></div>
+              <h3>Puasa Nazar</h3>
+              <p>Puasa yang diwajibkan seseorang atas dirinya sendiri karena bernazar (berjanji) untuk melakukan ketaatan kepada Allah.</p>
+              <dl class="meta-list">
+                <div><dt>Hukum</dt><dd>Wajib dipenuhi apabila nazarnya berupa ketaatan.</dd></div>
+                <div><dt>Waktu</dt><dd>Sesuai isi nazar, selama bukan hari yang diharamkan.</dd></div>
+                <div><dt>Penjelasan</dt><dd>&ldquo;Barang siapa bernazar untuk menaati Allah, hendaklah ia menaati-Nya&rdquo; (HR. Bukhari no. 6696).</dd></div>
+              </dl>
+            </article>
+            <article class="card">
+              <span class="icon-medal is-wajib"><i data-lucide="scale"></i></span>
+              <div class="card-meta"><span class="badge badge-wajib">Wajib</span></div>
+              <h3>Puasa Kaffarah</h3>
+              <p>Puasa sebagai tebusan (denda) atas pelanggaran tertentu dalam syariat.</p>
+              <dl class="meta-list">
+                <div><dt>Hukum</dt><dd>Wajib bagi yang terkena kewajiban kaffarah.</dd></div>
+                <div><dt>Waktu</dt><dd>Sesuai ketentuan jenis kaffarahnya.</dd></div>
+                <div><dt>Penjelasan</dt><dd>Contoh: berhubungan suami istri di siang Ramadan, kaffarahnya memerdekakan budak; jika tidak mampu, puasa dua bulan berturut-turut; jika tidak mampu, memberi makan 60 orang miskin (HR. Bukhari no. 1936; Muslim no. 1111). Kaffarah sumpah: puasa tiga hari bila tidak mampu memberi makan/pakaian (QS. Al-Ma&apos;idah: 89).</dd></div>
+              </dl>
+            </article>
+          </div>
+        </div>
+
+        <!-- Puasa sunnah -->
+        <div class="tab-panel" id="panel-sunnah" role="tabpanel" aria-labelledby="tab-sunnah" hidden>
+          <div class="grid grid-3">
+            <article class="card">
+              <span class="icon-medal"><i data-lucide="calendar-check"></i></span>
+              <div class="card-meta"><span class="badge badge-sunnah">Sunnah</span></div>
+              <h3>Puasa Senin dan Kamis</h3>
+              <dl class="meta-list">
+                <div><dt>Pengertian</dt><dd>Puasa sunnah rutin setiap hari Senin dan Kamis.</dd></div>
+                <div><dt>Waktu</dt><dd>Setiap Senin dan Kamis.</dd></div>
+                <div><dt>Keutamaan</dt><dd>Amal diperlihatkan pada hari Senin dan Kamis (HR. At-Tirmidzi no. 747); Senin adalah hari kelahiran Nabi SAW dan hari beliau diutus (HR. Muslim no. 1162).</dd></div>
+              </dl>
+            </article>
+            <article class="card">
+              <span class="icon-medal is-gold"><i data-lucide="moon"></i></span>
+              <div class="card-meta"><span class="badge badge-sunnah">Sunnah</span></div>
+              <h3>Puasa Ayyamul Bidh</h3>
+              <dl class="meta-list">
+                <div><dt>Pengertian</dt><dd>Puasa pada &ldquo;hari-hari putih&rdquo;, saat bulan purnama bersinar terang.</dd></div>
+                <div><dt>Waktu</dt><dd>Tanggal 13, 14, dan 15 setiap bulan Hijriah (kecuali 13 Dzulhijjah).</dd></div>
+                <div><dt>Keutamaan</dt><dd>Puasa tiga hari setiap bulan seperti puasa sepanjang tahun (HR. Bukhari no. 1979; HR. At-Tirmidzi no. 761).</dd></div>
+              </dl>
+            </article>
+            <article class="card">
+              <span class="icon-medal"><i data-lucide="mountain"></i></span>
+              <div class="card-meta"><span class="badge badge-sunnah">Sunnah Muakkadah</span></div>
+              <h3>Puasa Arafah</h3>
+              <dl class="meta-list">
+                <div><dt>Pengertian</dt><dd>Puasa pada hari wukuf jamaah haji di Arafah, bagi yang tidak berhaji.</dd></div>
+                <div><dt>Waktu</dt><dd>9 Dzulhijjah.</dd></div>
+                <div><dt>Keutamaan</dt><dd>Diharapkan menghapus dosa setahun sebelum dan sesudahnya (HR. Muslim no. 1162).</dd></div>
+              </dl>
+            </article>
+            <article class="card">
+              <span class="icon-medal"><i data-lucide="sunrise"></i></span>
+              <div class="card-meta"><span class="badge badge-sunnah">Sunnah</span></div>
+              <h3>Puasa Asyura</h3>
+              <dl class="meta-list">
+                <div><dt>Pengertian</dt><dd>Puasa pada hari kesepuluh bulan Muharram, dianjurkan disertai Tasu&apos;a (9 Muharram).</dd></div>
+                <div><dt>Waktu</dt><dd>10 Muharram (dan 9 Muharram).</dd></div>
+                <div><dt>Keutamaan</dt><dd>Diharapkan menghapus dosa setahun sebelumnya (HR. Muslim no. 1162; anjuran Tasu&apos;a: HR. Muslim no. 1134).</dd></div>
+              </dl>
+            </article>
+            <article class="card">
+              <span class="icon-medal"><i data-lucide="gift"></i></span>
+              <div class="card-meta"><span class="badge badge-sunnah">Sunnah</span></div>
+              <h3>Puasa 6 Hari Syawal</h3>
+              <dl class="meta-list">
+                <div><dt>Pengertian</dt><dd>Puasa enam hari pada bulan Syawal setelah Idulfitri.</dd></div>
+                <div><dt>Waktu</dt><dd>2–30 Syawal, boleh berurutan atau terpisah.</dd></div>
+                <div><dt>Keutamaan</dt><dd>Bersama puasa Ramadan, pahalanya seperti puasa setahun (HR. Muslim no. 1164).</dd></div>
+              </dl>
+            </article>
+            <article class="card">
+              <span class="icon-medal is-gold"><i data-lucide="tent"></i></span>
+              <div class="card-meta"><span class="badge badge-sunnah">Sunnah</span></div>
+              <h3>Puasa 9 Hari Awal Dzulhijjah</h3>
+              <dl class="meta-list">
+                <div><dt>Pengertian</dt><dd>Puasa pada tanggal 1–9 Dzulhijjah sebagai bagian dari amal saleh di sepuluh hari pertama.</dd></div>
+                <div><dt>Waktu</dt><dd>1–9 Dzulhijjah (tidak termasuk 10 Dzulhijjah).</dd></div>
+                <div><dt>Keutamaan</dt><dd>Tidak ada hari yang amal saleh di dalamnya lebih dicintai Allah daripada sepuluh hari ini (HR. Bukhari no. 969).</dd></div>
+              </dl>
+            </article>
+            <article class="card">
+              <span class="icon-medal"><i data-lucide="repeat"></i></span>
+              <div class="card-meta"><span class="badge badge-sunnah">Sunnah</span></div>
+              <h3>Puasa Daud</h3>
+              <dl class="meta-list">
+                <div><dt>Pengertian</dt><dd>Puasa sehari dan berbuka sehari, sebagaimana puasa Nabi Daud a.s.</dd></div>
+                <div><dt>Waktu</dt><dd>Bergantian setiap hari, selain hari yang diharamkan.</dd></div>
+                <div><dt>Keutamaan</dt><dd>Puasa yang paling dicintai Allah adalah puasa Daud (HR. Bukhari no. 1131; Muslim no. 1159).</dd></div>
+              </dl>
+            </article>
+          </div>
+        </div>
+
+        <!-- Puasa haram & makruh -->
+        <div class="tab-panel" id="panel-haram" role="tabpanel" aria-labelledby="tab-haram" hidden>
+          <div class="grid grid-3">
+            <article class="card">
+              <span class="icon-medal is-haram"><i data-lucide="party-popper"></i></span>
+              <div class="card-meta"><span class="badge badge-haram">Haram</span></div>
+              <h3>1 Syawal (Idulfitri)</h3>
+              <p>Hari raya setelah Ramadan. Rasulullah SAW melarang berpuasa pada hari Idulfitri dan Iduladha (HR. Bukhari no. 1990; Muslim no. 1137).</p>
+            </article>
+            <article class="card">
+              <span class="icon-medal is-haram"><i data-lucide="beef"></i></span>
+              <div class="card-meta"><span class="badge badge-haram">Haram</span></div>
+              <h3>10 Dzulhijjah (Iduladha)</h3>
+              <p>Hari raya kurban. Berpuasa pada hari ini dilarang berdasarkan hadis yang sama.</p>
+            </article>
+            <article class="card">
+              <span class="icon-medal is-haram"><i data-lucide="utensils"></i></span>
+              <div class="card-meta"><span class="badge badge-haram">Haram</span></div>
+              <h3>11–13 Dzulhijjah (Tasyrik)</h3>
+              <p>&ldquo;Hari-hari Tasyrik adalah hari makan, minum, dan berzikir kepada Allah&rdquo; (HR. Muslim no. 1141). Jumhur ulama mengharamkan puasa pada hari ini; sebagian ulama memberi keringanan bagi jamaah haji yang tidak mendapatkan hewan hadyu (HR. Bukhari no. 1997).</p>
+            </article>
+          </div>
+          <div class="section" style="margin-top: 24px">
+            <article class="card card-static">
+              <span class="icon-medal is-gold"><i data-lucide="alert-triangle"></i></span>
+              <div class="card-meta"><span class="badge badge-makruh">Makruh</span></div>
+              <h3>Contoh Puasa yang Kurang Dianjurkan (Makruh)</h3>
+              <ul class="check-list">
+                <li><span><strong>Mengkhususkan hari Jumat saja.</strong> &ldquo;Janganlah salah seorang di antara kalian berpuasa pada hari Jumat kecuali berpuasa pula sehari sebelum atau sesudahnya&rdquo; (HR. Bukhari no. 1985; Muslim no. 1144). Tidak makruh jika bertepatan dengan kebiasaan puasa (misalnya puasa Daud) atau sebab lain seperti qadha, Arafah, atau Asyura.</span></li>
+                <li><span><strong>Mengkhususkan hari Sabtu saja</strong> — dinilai makruh oleh sebagian ulama mazhab Syafi&apos;i dan Hanbali berdasarkan hadis riwayat Abu Dawud no. 2421; sebagian ulama lain memperselisihkan kesahihan hadis tersebut.</span></li>
+                <li><span><strong>Puasa terus-menerus sepanjang tahun (puasa dahr)</strong> — Rasulullah SAW menasihati Abdullah bin Amr agar tidak melakukannya dan menunjukkan puasa Daud sebagai yang paling utama (HR. Bukhari no. 1976; Muslim no. 1159).</span></li>
+                <li><span><strong>Puasa sunnah oleh istri tanpa izin suami</strong> yang sedang berada di rumah (HR. Bukhari no. 5195). Ulama berbeda pendapat apakah hukumnya makruh atau haram.</span></li>
+              </ul>
+              <p class="source"><strong>Catatan:</strong> Penilaian makruh bisa berbeda antarmazhab. Rujuk ulama atau lembaga keagamaan setempat untuk kasus tertentu.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tabel perbandingan -->
+        <div class="tab-panel" id="panel-tabel" role="tabpanel" aria-labelledby="tab-tabel" hidden>
+          <div class="table-wrap">
+            <table>
+              <caption class="sr-only">Perbandingan puasa wajib dan puasa sunnah</caption>
+              <thead>
+                <tr><th scope="col">Aspek</th><th scope="col">Puasa Wajib</th><th scope="col">Puasa Sunnah</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Hukum</th><td>Wajib; berdosa jika ditinggalkan tanpa uzur.</td><td>Dianjurkan; berpahala jika dikerjakan, tidak berdosa jika ditinggalkan.</td></tr>
+                <tr><th scope="row">Contoh</th><td>Ramadan, qadha, nazar, kaffarah.</td><td>Senin–Kamis, Ayyamul Bidh, Arafah, Asyura, Syawal, Daud.</td></tr>
+                <tr><th scope="row">Waktu niat</th><td>Malam hari sebelum fajar menurut mazhab Syafi&apos;i dan Hanbali (HR. Abu Dawud no. 2454). Mazhab Maliki membolehkan niat sekali untuk sebulan Ramadan; mazhab Hanafi membolehkan sebelum tengah hari.</td><td>Boleh berniat pada siang hari selama belum melakukan pembatal puasa (HR. Muslim no. 1154), menurut jumhur ulama.</td></tr>
+                <tr><th scope="row">Jika ditinggalkan karena uzur</th><td>Wajib diganti (qadha), atau fidyah bagi yang tidak mampu secara permanen.</td><td>Tidak wajib diganti.</td></tr>
+                <tr><th scope="row">Jika dibatalkan di tengah hari</th><td>Berdosa bila tanpa uzur dan wajib diqadha.</td><td>Menurut Syafi&apos;i dan Hanbali boleh dan tidak wajib qadha; menurut Hanafi dan Maliki wajib diqadha bila dibatalkan tanpa uzur.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MENU 3: KALENDER ================= -->
+    <section class="page" id="kalender" aria-labelledby="kalenderTitle">
+      <header class="page-hero">
+        <div class="container">
+          <span class="eyebrow"><i data-lucide="calendar-days"></i>Menu 3</span>
+          <h1 id="kalenderTitle">Kalender Puasa Islami</h1>
+          <p>Kalender Masehi dan Hijriah dengan penanda puasa wajib, sunnah, dan hari yang diharamkan. Tekan sebuah tanggal untuk melihat detailnya.</p>
+        </div>
+      </header>
+      <div class="container">
+        <div class="note" style="margin-bottom: 24px">
+          <i data-lucide="info"></i>
+          <p><strong>Penting:</strong> Tanggal Hijriah di kalender ini adalah <strong>hasil perhitungan (estimasi)</strong>, bukan jadwal resmi. Awal Ramadan, Syawal, dan Dzulhijjah di Indonesia ditetapkan Kementerian Agama RI melalui sidang isbat dan dapat berbeda ±1 hari dengan perhitungan ini maupun dengan ketetapan ormas Islam. Gunakan &ldquo;Penyesuaian tanggal Hijriah&rdquo; untuk menyesuaikan dengan pengumuman resmi.</p>
+        </div>
+
+        <div class="cal-layout">
+          <article class="card card-static cal-card">
+            <div class="cal-toolbar">
+              <button type="button" class="btn btn-outline btn-icon" id="calPrev" aria-label="Bulan sebelumnya"><i data-lucide="chevron-left"></i></button>
+              <div class="cal-title" aria-live="polite">
+                <h2 id="calMonthTitle">—</h2>
+                <p id="calHijriTitle">—</p>
+              </div>
+              <button type="button" class="btn btn-outline btn-icon" id="calNext" aria-label="Bulan berikutnya"><i data-lucide="chevron-right"></i></button>
+            </div>
+            <div class="cal-weekdays" aria-hidden="true">
+              <span>Min</span><span>Sen</span><span>Sel</span><span>Rab</span><span>Kam</span><span>Jum</span><span>Sab</span>
+            </div>
+            <div class="cal-grid" id="calGrid"></div>
+            <div class="legend" aria-label="Keterangan warna">
+              <span><i style="background: var(--cal-sunnah)"></i>Puasa sunnah</span>
+              <span><i style="background: var(--cal-wajib)"></i>Wajib / qadha</span>
+              <span><i style="background: var(--cal-haram)"></i>Haram berpuasa</span>
+              <span><i style="background: var(--cal-multi)"></i>Beberapa puasa bertepatan</span>
+              <span><i style="background: var(--cal-biasa); border: 1px solid var(--sage)"></i>Hari biasa</span>
+            </div>
+            <p class="muted" style="margin: 12px 0 0">Angka kecil di kanan bawah setiap tanggal adalah tanggal Hijriah. Penanda Senin–Kamis, Ayyamul Bidh, Arafah, Asyura, Ramadan, Syawal, dan hari tasyrik dihitung otomatis.</p>
+          </article>
+
+          <aside class="cal-side" aria-label="Pengaturan dan daftar hari penting">
+            <article class="card card-static">
+              <h3>Pengaturan Hijriah</h3>
+              <div class="field">
+                <label for="hijriOffset">Penyesuaian tanggal Hijriah</label>
+                <select id="hijriOffset" class="input">
+                  <option value="-2">−2 hari</option>
+                  <option value="-1">−1 hari</option>
+                  <option value="0">Tanpa penyesuaian</option>
+                  <option value="1">+1 hari</option>
+                  <option value="2">+2 hari</option>
+                </select>
+                <small>Metode: <span id="hijriMethodInfo">—</span>. Perhitungan dilakukan di perangkat Anda tanpa koneksi internet.</small>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" id="calToday"><i data-lucide="locate-fixed"></i>Kembali ke bulan ini</button>
+            </article>
+            <article class="card card-static">
+              <h3>Hari Penting Bulan Ini</h3>
+              <ul class="event-list" id="calEvents"></ul>
+            </article>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MENU 4: CATATAN PUASA & QADHA ================= -->
+    <section class="page" id="catatan" aria-labelledby="catatanTitle">
+      <header class="page-hero">
+        <div class="container">
+          <span class="eyebrow"><i data-lucide="notebook-pen"></i>Menu 4</span>
+          <h1 id="catatanTitle">Catatan Puasa &amp; Qadha</h1>
+          <p>Catat tanggungan puasa, jadwalkan qadha, dan pantau progres penggantian secara pribadi.</p>
+        </div>
+      </header>
+      <div class="container">
+        <div class="section intro-split">
+          <article class="card card-static">
+            <span class="icon-medal is-gold"><i data-lucide="flower-2"></i></span>
+            <h2>Puasa bagi Perempuan yang Haid</h2>
+            <p>Perempuan yang sedang mengalami haid tidak diperbolehkan menjalankan puasa, baik puasa wajib maupun sunnah. Puasa Ramadan yang ditinggalkan karena haid wajib diganti setelah suci. Berbeda dengan salat, salat yang ditinggalkan selama haid tidak wajib diqadha.</p>
+            <p class="arabic" lang="ar">كُنَّا نُؤْمَرُ بِقَضَاءِ الصَّوْمِ وَلَا نُؤْمَرُ بِقَضَاءِ الصَّلَاةِ</p>
+            <p class="translation">&ldquo;Kami diperintahkan untuk mengqadha puasa dan tidak diperintahkan untuk mengqadha salat.&rdquo;</p>
+            <p class="source"><strong>Sumber:</strong> Perkataan Aisyah r.a., HR. Muslim no. 335.</p>
+          </article>
+          <div class="stack">
+            <div class="note note-info">
+              <i data-lucide="lock"></i>
+              <p><strong>Privasi terjaga.</strong> Semua catatan hanya disimpan di perangkat ini (localStorage) dan tidak pernah dikirim ke server mana pun. Data <strong>tidak tersinkron otomatis</strong> antarperangkat atau antarbrowser, dan dapat hilang jika data browser dibersihkan. Kami tidak meminta nama, email, atau data pribadi lainnya.</p>
+            </div>
+            <div class="note storage-warning">
+              <i data-lucide="alert-triangle"></i>
+              <p>Penyimpanan perangkat tidak tersedia di browser ini (misalnya mode privat). Catatan hanya tersimpan sementara selama halaman terbuka.</p>
+            </div>
+            <button type="button" class="btn btn-danger" id="wipeAll"><i data-lucide="trash-2"></i>Hapus seluruh data pribadi</button>
+          </div>
+        </div>
+
+        <div class="section tracker-grid">
+          <!-- Ringkasan utang puasa -->
+          <article class="card card-static">
+            <h2>Tanggungan Puasa Qadha</h2>
+            <form id="qadhaForm" class="stack" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="qadhaOwed">Jumlah hari ditinggalkan</label>
+                  <input type="number" id="qadhaOwed" class="input" min="0" max="365" step="1" inputmode="numeric" required>
+                </div>
+                <div class="field">
+                  <label for="qadhaPaid">Jumlah hari sudah diganti</label>
+                  <input type="number" id="qadhaPaid" class="input" min="0" max="365" step="1" inputmode="numeric" required>
+                </div>
+              </div>
+              <p class="field-error" id="qadhaFormError" role="alert"></p>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary"><i data-lucide="save"></i>Simpan catatan</button>
+              </div>
+            </form>
+            <div class="stat-row">
+              <div class="stat"><strong id="statOwed">0</strong><span>Utang puasa</span></div>
+              <div class="stat"><strong id="statPaid">0</strong><span>Sudah diganti</span></div>
+              <div class="stat is-remaining"><strong id="statRemaining">0</strong><span>Sisa utang</span></div>
+            </div>
+            <div class="progress-label"><span id="progressText">—</span><span id="progressPct">0%</span></div>
+            <div class="progress" id="progressWrap" role="progressbar" aria-label="Progres penyelesaian qadha" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div class="progress-bar" id="progressBar"></div>
+            </div>
+          </article>
+
+          <!-- Tandai puasa qadha -->
+          <article class="card card-static">
+            <h2>Tandai Puasa Qadha</h2>
+            <p>Tandai hari ketika Anda telah melaksanakan puasa qadha. Jumlah &ldquo;sudah diganti&rdquo; bertambah otomatis.</p>
+            <form id="markForm" class="stack" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="markDate">Tanggal pelaksanaan</label>
+                  <input type="date" id="markDate" class="input" required>
+                </div>
+                <div class="field">
+                  <label for="markNote">Catatan (opsional)</label>
+                  <input type="text" id="markNote" class="input" maxlength="80" placeholder="Contoh: qadha hari ke-1">
+                </div>
+              </div>
+              <p class="field-error" id="markError" role="alert"></p>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-gold"><i data-lucide="check-circle-2"></i>Tandai sudah dilaksanakan</button>
+              </div>
+            </form>
+          </article>
+
+          <!-- Jadwal qadha -->
+          <article class="card card-static">
+            <h2>Jadwal Qadha</h2>
+            <p>Pilih tanggal untuk merencanakan qadha. Jadwal juga tampil di Kalender Puasa berwarna biru. Anda juga bisa menjadwalkan langsung dengan menekan tanggal di kalender.</p>
+            <form id="scheduleForm" class="row" novalidate>
+              <div class="field" style="flex: 1 1 180px">
+                <label for="scheduleDate">Tanggal rencana qadha</label>
+                <input type="date" id="scheduleDate" class="input">
+              </div>
+              <button type="submit" class="btn btn-primary" style="align-self: flex-end"><i data-lucide="calendar-plus"></i>Tambah jadwal</button>
+            </form>
+            <ul class="item-list" id="scheduleList"></ul>
+            <a href="#kalender" class="btn btn-outline btn-sm" data-route="kalender" style="align-self: flex-start"><i data-lucide="calendar-days"></i>Buka kalender</a>
+          </article>
+
+          <!-- Riwayat -->
+          <article class="card card-static">
+            <h2>Riwayat Puasa Qadha</h2>
+            <ul class="item-list" id="historyList"></ul>
+          </article>
+        </div>
+
+        <!-- Catatan Ramadan umum -->
+        <div class="section">
+          <article class="card card-static">
+            <div class="card-top">
+              <h2 class="mt-0">Catatan Puasa Ramadan</h2>
+              <div class="field" style="min-width: 200px">
+                <label for="ramadanYear" class="sr-only">Pilih tahun Ramadan</label>
+                <select id="ramadanYear" class="input"></select>
+              </div>
+            </div>
+            <p>Tekan nomor hari untuk mengubah status: <strong>kosong → Puasa → Udzur (tidak berpuasa) → kosong</strong>. Hari udzur dapat ditambahkan ke tanggungan qadha.</p>
+            <div class="ramadan-grid" id="ramadanGrid"></div>
+            <div class="row">
+              <span class="badge badge-sunnah">Puasa: <span id="ramadanPuasa">0</span> hari</span>
+              <span class="badge badge-gold">Udzur: <span id="ramadanUdzur">0</span> hari</span>
+              <button type="button" class="btn btn-primary btn-sm" id="ramadanTransfer">Tambahkan ke tanggungan qadha</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MENU 5: AL-QUR'AN & HADIS ================= -->
+    <section class="page" id="dalil" aria-labelledby="dalilTitle">
+      <header class="page-hero">
+        <div class="container">
+          <span class="eyebrow"><i data-lucide="book-marked"></i>Menu 5</span>
+          <h1 id="dalilTitle">Al-Qur&apos;an &amp; Hadis tentang Puasa</h1>
+          <p>Ayat dan hadis pilihan beserta transliterasi, terjemahan, makna singkat, dan sumber rujukannya.</p>
+        </div>
+      </header>
+      <div class="container">
+        <div class="note note-info" style="margin-bottom: 24px">
+          <i data-lucide="info"></i>
+          <p>Terjemahan ayat mengikuti <strong>Al-Qur&apos;an dan Terjemahannya Kementerian Agama RI</strong> (dapat dicek di quran.kemenag.go.id). Penomoran hadis mengikuti penomoran yang umum digunakan (Shahih Muslim versi Muhammad Fuad Abdul Baqi) dan dapat berbeda pada edisi lain.</p>
+        </div>
+
+        <div class="section">
+          <div class="section-head"><span class="eyebrow">Al-Qur&apos;an</span><h2>Ayat-ayat Puasa</h2></div>
+          <div class="grid">
+            <article class="card card-static dalil-card" id="ayat-183">
+              <div class="card-top"><h3>QS. Al-Baqarah [2]: 183</h3><button type="button" class="btn btn-outline btn-sm copy-btn" data-copy="ayat-183"><i data-lucide="copy"></i>Salin</button></div>
+              <p class="arabic" lang="ar" data-copy-part>يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ</p>
+              <p class="translit" data-copy-part>Yā ayyuhal-lażīna āmanū kutiba ‘alaikumuṣ-ṣiyāmu kamā kutiba ‘alal-lażīna min qablikum la‘allakum tattaqūn(a).</p>
+              <p class="translation" data-copy-part>&ldquo;Wahai orang-orang yang beriman, diwajibkan atas kamu berpuasa sebagaimana diwajibkan atas orang-orang sebelum kamu agar kamu bertakwa.&rdquo; (QS. Al-Baqarah: 183)</p>
+              <p class="meaning">Ayat ini menjadi dasar kewajiban puasa Ramadan. Tujuan utamanya adalah membentuk pribadi yang bertakwa.</p>
+              <p class="source"><strong>Sumber:</strong> Al-Qur&apos;an dan Terjemahannya, Kementerian Agama RI.</p>
+            </article>
+
+            <article class="card card-static dalil-card" id="ayat-184">
+              <div class="card-top"><h3>QS. Al-Baqarah [2]: 184</h3><button type="button" class="btn btn-outline btn-sm copy-btn" data-copy="ayat-184"><i data-lucide="copy"></i>Salin</button></div>
+              <p class="arabic" lang="ar" data-copy-part>أَيَّامًا مَّعْدُودَٰتٍ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌ طَعَامُ مِسْكِينٍ ۖ فَمَن تَطَوَّعَ خَيْرًا فَهُوَ خَيْرٌ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ</p>
+              <p class="translit" data-copy-part>Ayyāmam ma‘dūdāt(in), fa man kāna minkum marīḍan au ‘alā safarin fa ‘iddatum min ayyāmin ukhar(a), wa ‘alal-lażīna yuṭīqūnahū fidyatun ṭa‘āmu miskīn(in), fa man taṭawwa‘a khairan fa huwa khairul lah(ū), wa an taṣūmū khairul lakum in kuntum ta‘lamūn(a).</p>
+              <p class="translation" data-copy-part>&ldquo;(Yaitu) beberapa hari tertentu. Maka, siapa di antara kamu sakit atau dalam perjalanan (lalu tidak berpuasa), (wajib mengganti) sebanyak hari (yang ditinggalkannya) pada hari-hari yang lain. Bagi orang yang berat menjalankannya, wajib membayar fidyah, yaitu memberi makan seorang miskin. Siapa dengan kerelaan hati mengerjakan kebajikan, itu lebih baik baginya dan berpuasa itu lebih baik bagimu jika kamu mengetahui(-nya).&rdquo; (QS. Al-Baqarah: 184)</p>
+              <p class="meaning">Ayat ini menjelaskan keringanan bagi orang sakit dan musafir untuk tidak berpuasa lalu menggantinya di hari lain (qadha), serta fidyah bagi yang berat menjalankannya.</p>
+              <p class="source"><strong>Sumber:</strong> Al-Qur&apos;an dan Terjemahannya, Kementerian Agama RI.</p>
+            </article>
+
+            <article class="card card-static dalil-card" id="ayat-185">
+              <div class="card-top"><h3>QS. Al-Baqarah [2]: 185</h3><button type="button" class="btn btn-outline btn-sm copy-btn" data-copy="ayat-185"><i data-lucide="copy"></i>Salin</button></div>
+              <p class="arabic" lang="ar" data-copy-part>شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًى لِّلنَّاسِ وَبَيِّنَٰتٍ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ</p>
+              <p class="translit" data-copy-part>Syahru ramaḍānal-lażī unzila fīhil-qur’ānu hudal lin-nāsi wa bayyinātim minal-hudā wal-furqān(i), fa man syahida minkumusy-syahra falyaṣumh(u), wa man kāna marīḍan au ‘alā safarin fa ‘iddatum min ayyāmin ukhar(a), yurīdullāhu bikumul-yusra wa lā yurīdu bikumul-‘usr(a), wa litukmilul-‘iddata wa litukabbirullāha ‘alā mā hadākum wa la‘allakum tasykurūn(a).</p>
+              <p class="translation" data-copy-part>&ldquo;Bulan Ramadan adalah (bulan) yang di dalamnya diturunkan Al-Qur&apos;an sebagai petunjuk bagi manusia dan penjelasan-penjelasan mengenai petunjuk itu serta pembeda (antara yang hak dan yang batil). Oleh karena itu, siapa di antara kamu hadir (di tempat tinggalnya atau bukan musafir) pada bulan itu, berpuasalah. Siapa yang sakit atau dalam perjalanan (lalu tidak berpuasa), maka (wajib menggantinya) sebanyak hari (yang ditinggalkannya) pada hari-hari yang lain. Allah menghendaki kemudahan bagimu dan tidak menghendaki kesukaran. Hendaklah kamu mencukupkan bilangannya dan mengagungkan Allah atas petunjuk-Nya yang diberikan kepadamu agar kamu bersyukur.&rdquo; (QS. Al-Baqarah: 185)</p>
+              <p class="meaning">Ramadan dimuliakan sebagai bulan turunnya Al-Qur&apos;an. Ayat ini juga menegaskan bahwa syariat puasa dibangun di atas kemudahan, bukan kesulitan.</p>
+              <p class="source"><strong>Sumber:</strong> Al-Qur&apos;an dan Terjemahannya, Kementerian Agama RI.</p>
+            </article>
+
+            <article class="card card-static dalil-card" id="ayat-187">
+              <div class="card-top"><h3>QS. Al-Baqarah [2]: 187</h3><button type="button" class="btn btn-outline btn-sm copy-btn" data-copy="ayat-187"><i data-lucide="copy"></i>Salin</button></div>
+              <p class="arabic" lang="ar" data-copy-part>أُحِلَّ لَكُمْ لَيْلَةَ ٱلصِّيَامِ ٱلرَّفَثُ إِلَىٰ نِسَآئِكُمْ ۚ هُنَّ لِبَاسٌ لَّكُمْ وَأَنتُمْ لِبَاسٌ لَّهُنَّ ۗ عَلِمَ ٱللَّهُ أَنَّكُمْ كُنتُمْ تَخْتَانُونَ أَنفُسَكُمْ فَتَابَ عَلَيْكُمْ وَعَفَا عَنكُمْ ۖ فَٱلْـَٰٔنَ بَٰشِرُوهُنَّ وَٱبْتَغُوا۟ مَا كَتَبَ ٱللَّهُ لَكُمْ ۚ وَكُلُوا۟ وَٱشْرَبُوا۟ حَتَّىٰ يَتَبَيَّنَ لَكُمُ ٱلْخَيْطُ ٱلْأَبْيَضُ مِنَ ٱلْخَيْطِ ٱلْأَسْوَدِ مِنَ ٱلْفَجْرِ ۖ ثُمَّ أَتِمُّوا۟ ٱلصِّيَامَ إِلَى ٱلَّيْلِ ۚ وَلَا تُبَٰشِرُوهُنَّ وَأَنتُمْ عَٰكِفُونَ فِى ٱلْمَسَٰجِدِ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَقْرَبُوهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ ءَايَٰتِهِۦ لِلنَّاسِ لَعَلَّهُمْ يَتَّقُونَ</p>
+              <p class="translit" data-copy-part>Uḥilla lakum lailataṣ-ṣiyāmir-rafaṡu ilā nisā’ikum, hunna libāsul lakum wa antum libāsul lahunn(a), ‘alimallāhu annakum kuntum takhtānūna anfusakum fa tāba ‘alaikum wa ‘afā ‘ankum, fal-āna bāsyirūhunna wabtagū mā katabal-lāhu lakum, wa kulū wasyrabū ḥattā yatabayyana lakumul-khaiṭul-abyaḍu minal-khaiṭil-aswadi minal-fajr(i), ṡumma atimmuṣ-ṣiyāma ilal-lail(i), wa lā tubāsyirūhunna wa antum ‘ākifūna fil-masājid(i), tilka ḥudūdullāhi falā taqrabūhā, każālika yubayyinullāhu āyātihī lin-nāsi la‘allahum yattaqūn(a).</p>
+              <p class="translation" data-copy-part>&ldquo;Dihalalkan bagimu pada malam hari puasa bercampur dengan istrimu. Mereka adalah pakaian bagimu dan kamu adalah pakaian bagi mereka. Allah mengetahui bahwa kamu tidak dapat menahan dirimu sendiri, tetapi Dia menerima tobatmu dan memaafkanmu. Maka, sekarang campurilah mereka dan carilah apa yang telah ditetapkan Allah bagimu. Makan dan minumlah hingga jelas bagimu (perbedaan) antara benang putih dan benang hitam, yaitu fajar. Kemudian, sempurnakanlah puasa sampai (datang) malam. Akan tetapi, jangan campuri mereka ketika kamu (dalam keadaan) beriktikaf di masjid. Itulah batas-batas (ketentuan) Allah. Maka, janganlah kamu mendekatinya. Demikianlah Allah menjelaskan ayat-ayat-Nya kepada manusia agar mereka bertakwa.&rdquo; (QS. Al-Baqarah: 187)</p>
+              <p class="meaning">Ayat ini menetapkan batas waktu puasa: dari terbit fajar hingga datangnya malam (terbenam matahari), serta hal yang dibolehkan pada malam hari Ramadan.</p>
+              <p class="source"><strong>Sumber:</strong> Al-Qur&apos;an dan Terjemahannya, Kementerian Agama RI.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-head"><span class="eyebrow">Hadis</span><h2>Hadis-hadis tentang Puasa</h2></div>
+          <div class="grid grid-2">
+            <article class="card card-static dalil-card" id="hadis-keutamaan">
+              <div class="card-top"><h3>Keutamaan Puasa Ramadan</h3><button type="button" class="btn btn-outline btn-sm copy-btn" data-copy="hadis-keutamaan"><i data-lucide="copy"></i>Salin</button></div>
+              <p class="arabic" lang="ar" data-copy-part>مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ</p>
+              <p class="translit" data-copy-part>Man ṣāma ramaḍāna īmānan waḥtisāban gufira lahū mā taqaddama min żambih.</p>
+              <p class="translation" data-copy-part>&ldquo;Barang siapa berpuasa Ramadan karena iman dan mengharap pahala, niscaya diampuni dosanya yang telah lalu.&rdquo;</p>
+              <p class="meaning">Puasa yang dilandasi keimanan dan keikhlasan menjadi sebab ampunan Allah.</p>
+              <p class="source"><strong>Sumber:</strong> HR. Bukhari no. 38 dan Muslim no. 760, dari Abu Hurairah r.a.</p>
+            </article>
+
+            <article class="card card-static dalil-card" id="hadis-milik-allah">
+              <div class="card-top"><h3>Puasa Milik Allah</h3><button type="button" class="btn btn-outline btn-sm copy-btn" data-copy="hadis-milik-allah"><i data-lucide="copy"></i>Salin</button></div>
+              <p class="arabic" lang="ar" data-copy-part>قَالَ اللَّهُ: كُلُّ عَمَلِ ابْنِ آدَمَ لَهُ إِلَّا الصِّيَامَ، فَإِنَّهُ لِي وَأَنَا أَجْزِي بِهِ</p>
+              <p class="translit" data-copy-part>Qālallāh: kullu ‘amalibni ādama lahū illaṣ-ṣiyām, fa innahū lī wa ana ajzī bih.</p>
+              <p class="translation" data-copy-part>&ldquo;Allah berfirman: Setiap amal anak Adam adalah untuknya kecuali puasa, sesungguhnya puasa itu untuk-Ku dan Aku yang akan membalasnya.&rdquo;</p>
+              <p class="meaning">Hadis qudsi ini menunjukkan keistimewaan puasa sebagai ibadah yang sangat dekat dengan keikhlasan.</p>
+              <p class="source"><strong>Sumber:</strong> HR. Bukhari no. 1904 dan Muslim no. 1151, dari Abu Hurairah r.a.</p>
+            </article>
+
+            <article class="card card-static dalil-card" id="hadis-perisai">
+              <div class="card-top"><h3>Puasa adalah Perisai</h3><button type="button" class="btn btn-outline btn-sm copy-btn" data-copy="hadis-perisai"><i data-lucide="copy"></i>Salin</button></div>
+              <p class="arabic" lang="ar" data-copy-part>الصِّيَامُ جُنَّةٌ، فَلَا يَرْفُثْ وَلَا يَجْهَلْ، وَإِنِ امْرُؤٌ قَاتَلَهُ أَوْ شَاتَمَهُ فَلْيَقُلْ: إِنِّي صَائِمٌ، مَرَّتَيْنِ</p>
+              <p class="translit" data-copy-part>Aṣ-ṣiyāmu junnah, falā yarfuṡ wa lā yajhal, wa inimru’un qātalahū au syātamahū falyaqul: innī ṣā’im, marratain.</p>
+              <p class="translation" data-copy-part>&ldquo;Puasa adalah perisai. Maka janganlah (orang yang berpuasa) berkata kotor dan berbuat bodoh. Jika ada orang yang memerangi atau mencelanya, hendaklah ia mengatakan: Sesungguhnya aku sedang berpuasa, (sebanyak) dua kali.&rdquo;</p>
+              <p class="meaning">Puasa melindungi dari perbuatan maksiat di dunia dan dari api neraka di akhirat, asalkan dijaga dari perkataan dan perbuatan buruk.</p>
+              <p class="source"><strong>Sumber:</strong> HR. Bukhari no. 1894, dari Abu Hurairah r.a. (lafaz serupa dalam Muslim no. 1151).</p>
+            </article>
+
+            <article class="card card-static dalil-card" id="hadis-senin-kamis">
+              <div class="card-top"><h3>Puasa Senin dan Kamis</h3><button type="button" class="btn btn-outline btn-sm copy-btn" data-copy="hadis-senin-kamis"><i data-lucide="copy"></i>Salin</button></div>
+              <p class="arabic" lang="ar" data-copy-part>تُعْرَضُ الْأَعْمَالُ يَوْمَ الِاثْنَيْنِ وَالْخَمِيسِ، فَأُحِبُّ أَنْ يُعْرَضَ عَمَلِي وَأَنَا صَائِمٌ</p>
+              <p class="translit" data-copy-part>Tu‘raḍul-a‘mālu yaumal-iṡnaini wal-khamīs, fa uḥibbu an yu‘raḍa ‘amalī wa ana ṣā’im.</p>
+              <p class="translation" data-copy-part>&ldquo;Amal-amal diperlihatkan (kepada Allah) pada hari Senin dan Kamis, maka aku suka amalku diperlihatkan ketika aku sedang berpuasa.&rdquo;</p>
+              <p class="meaning">Puasa Senin dan Kamis adalah kebiasaan Rasulullah SAW. Dalam riwayat lain, beliau menyebut Senin sebagai hari kelahiran dan hari diutusnya beliau (HR. Muslim no. 1162).</p>
+              <p class="source"><strong>Sumber:</strong> HR. At-Tirmidzi no. 747, dari Abu Hurairah r.a.; dinilai hasan oleh At-Tirmidzi.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MENU 6: NIAT & DOA ================= -->
+    <section class="page" id="niat" aria-labelledby="niatTitle">
+      <header class="page-hero">
+        <div class="container">
+          <span class="eyebrow"><i data-lucide="hand-heart"></i>Menu 6</span>
+          <h1 id="niatTitle">Niat &amp; Doa Puasa</h1>
+          <p>Kumpulan lafaz niat dan doa berbuka puasa yang dapat disalin dengan mudah.</p>
+        </div>
+      </header>
+      <div class="container">
+        <div class="note" style="margin-bottom: 24px">
+          <i data-lucide="info"></i>
+          <p><strong>Tentang niat:</strong> Niat pada dasarnya adalah kehendak di dalam hati untuk berpuasa karena Allah. Melafazkan niat dianjurkan oleh sebagian ulama (terutama mazhab Syafi&apos;i) untuk membantu menghadirkan niat di hati, dan lafaz niat dapat berbeda menurut tradisi fikih. Lafaz niat di bawah ini adalah <strong>susunan ulama</strong> yang populer di Indonesia (dirujuk antara lain oleh NU Online), bukan lafaz dari hadis.</p>
+        </div>
+        <div class="grid grid-2">
+          <article class="card card-static dalil-card" id="niat-ramadan">
+            <div class="card-top"><h3>Niat Puasa Ramadan</h3><button type="button" class="btn btn-outline btn-sm" data-copy="niat-ramadan"><i data-lucide="copy"></i>Salin</button></div>
+            <p class="arabic" lang="ar" data-copy-part>نَوَيْتُ صَوْمَ غَدٍ عَنْ أَدَاءِ فَرْضِ شَهْرِ رَمَضَانَ هٰذِهِ السَّنَةِ لِلّٰهِ تَعَالَى</p>
+            <p class="translit" data-copy-part>Nawaitu ṣauma gadin ‘an adā’i farḍi syahri ramaḍāna hāżihis-sanati lillāhi ta‘ālā.</p>
+            <p class="translation" data-copy-part>&ldquo;Aku berniat puasa esok hari untuk menunaikan kewajiban bulan Ramadan tahun ini karena Allah Ta&apos;ala.&rdquo;</p>
+            <p class="meaning">Dibaca pada malam hari (setelah Maghrib hingga sebelum fajar) setiap malam Ramadan menurut mazhab Syafi&apos;i.</p>
+            <p class="source"><strong>Sumber:</strong> Lafaz susunan ulama mazhab Syafi&apos;i; NU Online.</p>
+          </article>
+          <article class="card card-static dalil-card" id="niat-sebulan">
+            <div class="card-top"><h3>Niat Puasa Ramadan Sebulan Penuh</h3><button type="button" class="btn btn-outline btn-sm" data-copy="niat-sebulan"><i data-lucide="copy"></i>Salin</button></div>
+            <p class="arabic" lang="ar" data-copy-part>نَوَيْتُ صَوْمَ جَمِيْعِ شَهْرِ رَمَضَانَ هٰذِهِ السَّنَةِ تَقْلِيْدًا لِلْإِمَامِ مَالِكٍ فَرْضًا لِلّٰهِ تَعَالَى</p>
+            <p class="translit" data-copy-part>Nawaitu ṣauma jamī‘i syahri ramaḍāna hāżihis-sanati taqlīdan lil-imāmi mālikin farḍan lillāhi ta‘ālā.</p>
+            <p class="translation" data-copy-part>&ldquo;Aku berniat puasa sepanjang bulan Ramadan tahun ini dengan mengikuti Imam Malik, fardhu karena Allah Ta&apos;ala.&rdquo;</p>
+            <p class="meaning">Dibaca pada malam pertama Ramadan sebagai antisipasi bila lupa berniat di malam tertentu, mengikuti pendapat mazhab Maliki. Niat harian tetap dianjurkan.</p>
+            <p class="source"><strong>Sumber:</strong> Pendapat mazhab Maliki; NU Online.</p>
+          </article>
+          <article class="card card-static dalil-card" id="niat-qadha">
+            <div class="card-top"><h3>Niat Puasa Qadha Ramadan</h3><button type="button" class="btn btn-outline btn-sm" data-copy="niat-qadha"><i data-lucide="copy"></i>Salin</button></div>
+            <p class="arabic" lang="ar" data-copy-part>نَوَيْتُ صَوْمَ غَدٍ عَنْ قَضَاءِ فَرْضِ شَهْرِ رَمَضَانَ لِلّٰهِ تَعَالَى</p>
+            <p class="translit" data-copy-part>Nawaitu ṣauma gadin ‘an qaḍā’i farḍi syahri ramaḍāna lillāhi ta‘ālā.</p>
+            <p class="translation" data-copy-part>&ldquo;Aku berniat puasa esok hari untuk mengqadha fardhu bulan Ramadan karena Allah Ta&apos;ala.&rdquo;</p>
+            <p class="meaning">Karena termasuk puasa wajib, niat qadha dilakukan pada malam hari sebelum fajar menurut mazhab Syafi&apos;i.</p>
+            <p class="source"><strong>Sumber:</strong> Lafaz susunan ulama mazhab Syafi&apos;i; NU Online.</p>
+          </article>
+          <article class="card card-static dalil-card" id="niat-senin">
+            <div class="card-top"><h3>Niat Puasa Senin</h3><button type="button" class="btn btn-outline btn-sm" data-copy="niat-senin"><i data-lucide="copy"></i>Salin</button></div>
+            <p class="arabic" lang="ar" data-copy-part>نَوَيْتُ صَوْمَ يَوْمِ الْاِثْنَيْنِ سُنَّةً لِلّٰهِ تَعَالَى</p>
+            <p class="translit" data-copy-part>Nawaitu ṣauma yaumil-iṡnaini sunnatan lillāhi ta‘ālā.</p>
+            <p class="translation" data-copy-part>&ldquo;Aku berniat puasa sunnah hari Senin karena Allah Ta&apos;ala.&rdquo;</p>
+            <p class="meaning">Untuk puasa sunnah, niat boleh dilakukan pada siang hari selama belum makan, minum, atau melakukan pembatal puasa (HR. Muslim no. 1154).</p>
+            <p class="source"><strong>Sumber:</strong> Lafaz susunan ulama; NU Online.</p>
+          </article>
+          <article class="card card-static dalil-card" id="niat-kamis">
+            <div class="card-top"><h3>Niat Puasa Kamis</h3><button type="button" class="btn btn-outline btn-sm" data-copy="niat-kamis"><i data-lucide="copy"></i>Salin</button></div>
+            <p class="arabic" lang="ar" data-copy-part>نَوَيْتُ صَوْمَ يَوْمِ الْخَمِيْسِ سُنَّةً لِلّٰهِ تَعَالَى</p>
+            <p class="translit" data-copy-part>Nawaitu ṣauma yaumil-khamīsi sunnatan lillāhi ta‘ālā.</p>
+            <p class="translation" data-copy-part>&ldquo;Aku berniat puasa sunnah hari Kamis karena Allah Ta&apos;ala.&rdquo;</p>
+            <p class="meaning">Puasa Kamis biasa dirangkaikan dengan puasa Senin sebagai amalan rutin pekanan.</p>
+            <p class="source"><strong>Sumber:</strong> Lafaz susunan ulama; NU Online.</p>
+          </article>
+          <article class="card card-static dalil-card" id="niat-sunnah-lain">
+            <div class="card-top"><h3>Niat Puasa Sunnah Lainnya</h3><button type="button" class="btn btn-outline btn-sm" data-copy="niat-sunnah-lain"><i data-lucide="copy"></i>Salin</button></div>
+            <p class="muted mt-0"><strong>Arafah</strong></p>
+            <p class="arabic" lang="ar" data-copy-part>نَوَيْتُ صَوْمَ عَرَفَةَ سُنَّةً لِلّٰهِ تَعَالَى</p>
+            <p class="translit" data-copy-part>Nawaitu ṣauma ‘arafata sunnatan lillāhi ta‘ālā. — &ldquo;Aku berniat puasa sunnah Arafah karena Allah Ta&apos;ala.&rdquo;</p>
+            <p class="muted mt-0"><strong>Ayyamul Bidh</strong></p>
+            <p class="arabic" lang="ar" data-copy-part>نَوَيْتُ صَوْمَ أَيَّامِ الْبِيْضِ سُنَّةً لِلّٰهِ تَعَالَى</p>
+            <p class="translit" data-copy-part>Nawaitu ṣauma ayyāmil-bīḍi sunnatan lillāhi ta‘ālā. — &ldquo;Aku berniat puasa sunnah Ayyamul Bidh karena Allah Ta&apos;ala.&rdquo;</p>
+            <p class="muted mt-0"><strong>Asyura</strong></p>
+            <p class="arabic" lang="ar" data-copy-part>نَوَيْتُ صَوْمَ عَاشُوْرَاءَ سُنَّةً لِلّٰهِ تَعَالَى</p>
+            <p class="translit" data-copy-part>Nawaitu ṣauma ‘āsyūrā’a sunnatan lillāhi ta‘ālā. — &ldquo;Aku berniat puasa sunnah Asyura karena Allah Ta&apos;ala.&rdquo;</p>
+            <p class="muted mt-0"><strong>Enam hari Syawal</strong></p>
+            <p class="arabic" lang="ar" data-copy-part>نَوَيْتُ صَوْمَ غَدٍ عَنْ سِتَّةٍ مِنْ شَوَّالٍ سُنَّةً لِلّٰهِ تَعَالَى</p>
+            <p class="translit" data-copy-part>Nawaitu ṣauma gadin ‘an sittatin min syawwālin sunnatan lillāhi ta‘ālā. — &ldquo;Aku berniat puasa sunnah enam hari Syawal esok hari karena Allah Ta&apos;ala.&rdquo;</p>
+            <p class="source"><strong>Sumber:</strong> Lafaz susunan ulama; NU Online. Dalil keutamaan puasa terkait tercantum di menu Jenis Puasa.</p>
+          </article>
+          <article class="card card-static dalil-card" id="doa-berbuka-1">
+            <div class="card-top"><h3>Doa Berbuka Puasa (1)</h3><button type="button" class="btn btn-outline btn-sm" data-copy="doa-berbuka-1"><i data-lucide="copy"></i>Salin</button></div>
+            <p class="arabic" lang="ar" data-copy-part>ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللّٰهُ</p>
+            <p class="translit" data-copy-part>Żahabaẓ-ẓama’u wabtallatil-‘urūqu wa ṡabatal-ajru in syā’allāh.</p>
+            <p class="translation" data-copy-part>&ldquo;Telah hilang rasa haus, urat-urat telah basah, dan pahala telah tetap, insya Allah.&rdquo;</p>
+            <p class="meaning">Diriwayatkan bahwa Rasulullah SAW membacanya ketika berbuka, sehingga dibaca setelah membatalkan puasa (setelah minum/makan kurma). Sebelum makan, ucapkan &ldquo;Bismillāh&rdquo;.</p>
+            <p class="source"><strong>Sumber:</strong> HR. Abu Dawud no. 2357, dari Ibnu Umar r.a.; dinilai hasan oleh Ad-Daraquthni dan Al-Albani.</p>
+          </article>
+          <article class="card card-static dalil-card" id="doa-berbuka-2">
+            <div class="card-top"><h3>Doa Berbuka Puasa (2)</h3><button type="button" class="btn btn-outline btn-sm" data-copy="doa-berbuka-2"><i data-lucide="copy"></i>Salin</button></div>
+            <p class="arabic" lang="ar" data-copy-part>اللّٰهُمَّ لَكَ صُمْتُ وَعَلَى رِزْقِكَ أَفْطَرْتُ</p>
+            <p class="translit" data-copy-part>Allāhumma laka ṣumtu wa ‘alā rizqika afṭartu.</p>
+            <p class="translation" data-copy-part>&ldquo;Ya Allah, untuk-Mu aku berpuasa dan dengan rezeki-Mu aku berbuka.&rdquo;</p>
+            <p class="meaning">Doa yang sangat populer di Indonesia. Sanadnya mursal sehingga dinilai lemah oleh sebagian ahli hadis, namun banyak ulama membolehkan mengamalkannya sebagai doa.</p>
+            <p class="source"><strong>Sumber:</strong> HR. Abu Dawud no. 2358, dari Mu&apos;adz bin Zuhrah (mursal).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MENU 7: SUNNAH & TIPS ================= -->
+    <section class="page" id="sunnah" aria-labelledby="sunnahTitle">
+      <header class="page-hero">
+        <div class="container">
+          <span class="eyebrow"><i data-lucide="sparkles"></i>Menu 7</span>
+          <h1 id="sunnahTitle">Sunnah &amp; Tips Berpuasa</h1>
+          <p>Amalan sunnah yang menyempurnakan puasa dan tips praktis agar tetap sehat dan bersemangat.</p>
+        </div>
+      </header>
+      <div class="container">
+        <div class="photo-band">
+          <div class="media"><img src="./images/kurma-berbuka.jpg" alt="Kurma dalam mangkuk keramik dan segelas air putih untuk berbuka puasa" data-fallback loading="lazy"></div>
+          <div class="media"><img src="./images/lentera.jpg" alt="Lentera Ramadan dari kuningan dengan ukiran geometris yang menyala keemasan" data-fallback loading="lazy"></div>
+        </div>
+
+        <div class="section">
+          <div class="section-head"><span class="eyebrow">Sunnah</span><h2>Sunnah-sunnah Puasa</h2></div>
+          <div class="grid grid-4">
+            <article class="card tip-card"><span class="num" aria-hidden="true">1</span><span class="icon-medal"><i data-lucide="alarm-clock"></i></span><h3>Mengakhirkan Sahur</h3><p>Bersahurlah, karena dalam sahur terdapat keberkahan (HR. Bukhari no. 1923; Muslim no. 1095). Disunnahkan mendekati waktu fajar.</p></article>
+            <article class="card tip-card"><span class="num" aria-hidden="true">2</span><span class="icon-medal"><i data-lucide="sunset"></i></span><h3>Menyegerakan Berbuka</h3><p>Manusia senantiasa dalam kebaikan selama menyegerakan berbuka (HR. Bukhari no. 1957; Muslim no. 1098).</p></article>
+            <article class="card tip-card"><span class="num" aria-hidden="true">3</span><span class="icon-medal"><i data-lucide="glass-water"></i></span><h3>Kurma atau Air Putih</h3><p>Rasulullah SAW berbuka dengan ruthab (kurma basah), jika tidak ada dengan tamr (kurma kering), jika tidak ada dengan beberapa teguk air (HR. Abu Dawud no. 2356; At-Tirmidzi no. 696).</p></article>
+            <article class="card tip-card"><span class="num" aria-hidden="true">4</span><span class="icon-medal"><i data-lucide="book-open"></i></span><h3>Membaca Al-Qur&apos;an</h3><p>Jibril menemui Rasulullah SAW setiap malam Ramadan untuk bertadarus Al-Qur&apos;an (HR. Bukhari no. 6).</p></article>
+            <article class="card tip-card"><span class="num" aria-hidden="true">5</span><span class="icon-medal"><i data-lucide="heart"></i></span><h3>Doa dan Zikir</h3><p>Perbanyak doa saat berpuasa dan menjelang berbuka. Doa orang yang berpuasa termasuk doa yang tidak tertolak (HR. At-Tirmidzi no. 3598).</p></article>
+            <article class="card tip-card"><span class="num" aria-hidden="true">6</span><span class="icon-medal"><i data-lucide="message-circle-off"></i></span><h3>Menjaga Ucapan</h3><p>Siapa yang tidak meninggalkan perkataan dan perbuatan dusta, Allah tidak butuh ia meninggalkan makan dan minumnya (HR. Bukhari no. 1903).</p></article>
+            <article class="card tip-card"><span class="num" aria-hidden="true">7</span><span class="icon-medal"><i data-lucide="hand-coins"></i></span><h3>Memperbanyak Sedekah</h3><p>Rasulullah SAW adalah orang paling dermawan, dan beliau lebih dermawan lagi di bulan Ramadan (HR. Bukhari no. 6; Muslim no. 2308).</p></article>
+            <article class="card tip-card"><span class="num" aria-hidden="true">8</span><span class="icon-medal"><i data-lucide="moon-star"></i></span><h3>Salat Tarawih</h3><p>Siapa menghidupkan malam Ramadan karena iman dan mengharap pahala, diampuni dosanya yang telah lalu (HR. Bukhari no. 37; Muslim no. 759).</p></article>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-head"><span class="eyebrow">Tips</span><h2>Tips Puasa Sehat</h2><p>Saran umum gaya hidup sehat. Jika memiliki kondisi medis, konsultasikan dengan tenaga kesehatan.</p></div>
+          <div class="grid grid-3">
+            <article class="card"><span class="icon-medal is-gold"><i data-lucide="salad"></i></span><h3>Sahur Bergizi</h3><p>Pilih karbohidrat kompleks, protein, sayur, dan buah agar energi bertahan lebih lama.</p></article>
+            <article class="card"><span class="icon-medal is-gold"><i data-lucide="droplets"></i></span><h3>Cukup Minum Air</h3><p>Minum air putih secara bertahap di antara waktu berbuka hingga sahur.</p></article>
+            <article class="card"><span class="icon-medal is-gold"><i data-lucide="scale"></i></span><h3>Tidak Berlebihan</h3><p>Hindari makan berlebihan saat berbuka; awali dengan yang ringan.</p></article>
+            <article class="card"><span class="icon-medal is-gold"><i data-lucide="heart-pulse"></i></span><h3>Jaga Kesehatan</h3><p>Tidur cukup dan tetap bergerak ringan. Orang sakit mendapat keringanan untuk tidak berpuasa.</p></article>
+            <article class="card"><span class="icon-medal is-gold"><i data-lucide="calendar-clock"></i></span><h3>Atur Aktivitas</h3><p>Jadwalkan pekerjaan berat di pagi hari dan sisakan waktu untuk ibadah.</p></article>
+            <article class="card"><span class="icon-medal is-gold"><i data-lucide="smile"></i></span><h3>Jaga Emosi</h3><p>Tahan amarah dan jaga perkataan. Jika diajak bertengkar, katakan &ldquo;aku sedang berpuasa&rdquo;.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MENU 8: MOTIVASI ================= -->
+    <section class="page" id="motivasi" aria-labelledby="motivasiTitle">
+      <header class="page-hero">
+        <div class="container">
+          <span class="eyebrow"><i data-lucide="sun"></i>Menu 8</span>
+          <h1 id="motivasiTitle">Motivasi Harian</h1>
+          <p>Kalimat renungan untuk menyemangati ibadah puasa, berganti otomatis setiap hari.</p>
+        </div>
+      </header>
+      <div class="container">
+        <div class="motivation-stage">
+          <div class="media" aria-hidden="true"><img src="./images/lentera.jpg" alt="" data-fallback loading="lazy"></div>
+          <div class="motivation-content">
+            <i data-lucide="quote"></i>
+            <p class="motivation-quote" id="motivationQuote" aria-live="polite">—</p>
+            <span class="motivation-count" id="motivationCount"></span>
+            <div class="motivation-actions">
+              <button type="button" class="btn btn-ghost-light" id="motivationPrev"><i data-lucide="chevron-left"></i>Sebelumnya</button>
+              <button type="button" class="btn btn-gold" id="motivationNext">Motivasi berikutnya<i data-lucide="chevron-right"></i></button>
+              <button type="button" class="btn btn-ghost-light" id="motivationCopy"><i data-lucide="copy"></i>Salin</button>
+              <button type="button" class="btn btn-ghost-light" id="motivationShare"><i data-lucide="share-2"></i>Bagikan</button>
+            </div>
+          </div>
+        </div>
+        <div class="note" style="margin-bottom: 24px">
+          <i data-lucide="info"></i>
+          <p>Kalimat motivasi ini adalah renungan yang disusun tim Sahabat Puasa, <strong>bukan</strong> kutipan ayat Al-Qur&apos;an atau hadis. Untuk dalil, lihat menu Al-Qur&apos;an &amp; Hadis.</p>
+        </div>
+        <div class="section">
+          <div class="section-head"><h2>Semua Motivasi</h2></div>
+          <ol class="motivation-list" id="motivationList"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MENU 9: KUIS & FAQ ================= -->
+    <section class="page" id="kuis" aria-labelledby="kuisTitle">
+      <header class="page-hero">
+        <div class="container">
+          <span class="eyebrow"><i data-lucide="circle-help"></i>Menu 9</span>
+          <h1 id="kuisTitle">Kuis &amp; FAQ</h1>
+          <p>Uji pemahaman Anda dengan <span id="quizTotal">16</span> soal pilihan ganda, lalu temukan jawaban pertanyaan yang sering diajukan.</p>
+        </div>
+      </header>
+      <div class="container">
+        <div class="section">
+          <article class="card card-static quiz-card">
+            <div id="quizStage" class="stack">
+              <div class="quiz-progress"><span id="quizCounter">Soal 1</span><span id="quizScoreLive">Skor: 0</span></div>
+              <div class="progress" aria-hidden="true"><div class="progress-bar" id="quizBar"></div></div>
+              <h2 class="quiz-question" id="quizQuestion" aria-live="polite">—</h2>
+              <div class="quiz-options" id="quizOptions" role="group" aria-label="Pilihan jawaban"></div>
+              <div class="quiz-feedback" id="quizFeedback" role="status" hidden></div>
+              <button type="button" class="btn btn-primary" id="quizNext" hidden>Soal berikutnya</button>
+            </div>
+            <div id="quizResult" class="quiz-result" hidden>
+              <h2>Hasil Kuis</h2>
+              <div class="score-ring" id="scoreRing"><div><span id="scoreValue">0</span></div></div>
+              <p id="scoreText"></p>
+              <ul class="review-list" id="reviewList"></ul>
+              <button type="button" class="btn btn-gold" id="quizRestart"><i data-lucide="rotate-ccw"></i>Ulangi kuis</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="section">
+          <div class="section-head" style="text-align:center; align-items:center"><span class="eyebrow">FAQ</span><h2>Pertanyaan yang Sering Diajukan</h2></div>
+          <div class="accordion">
+            <div class="acc-item">
+              <h3 class="mt-0"><button type="button" class="acc-trigger" aria-expanded="false" aria-controls="faq1" id="faq1-btn">Apakah menangis membatalkan puasa?<i data-lucide="chevron-down"></i></button></h3>
+              <div class="acc-panel" id="faq1" role="region" aria-labelledby="faq1-btn" aria-hidden="true"><div><div class="acc-panel-inner"><p>Tidak. Menangis tidak termasuk hal yang membatalkan puasa. Namun, hindari menelan air mata yang masuk ke mulut dengan sengaja.</p></div></div></div>
+            </div>
+            <div class="acc-item">
+              <h3 class="mt-0"><button type="button" class="acc-trigger" aria-expanded="false" aria-controls="faq2" id="faq2-btn">Apakah lupa membaca niat membatalkan puasa?<i data-lucide="chevron-down"></i></button></h3>
+              <div class="acc-panel" id="faq2" role="region" aria-labelledby="faq2-btn" aria-hidden="true"><div><div class="acc-panel-inner">
+                <p>Niat adalah kehendak di dalam hati, sehingga yang terpenting adalah adanya niat, bukan lafaz yang diucapkan. Bangun untuk sahur dengan maksud berpuasa sudah dianggap berniat oleh banyak ulama.</p>
+                <p>Jika benar-benar tidak ada niat sama sekali di malam hari untuk puasa Ramadan, menurut mazhab Syafi&apos;i dan Hanbali puasanya tidak sah (berdasarkan HR. Abu Dawud no. 2454) dan wajib diqadha, tetapi tetap menahan diri (imsak) sepanjang hari untuk menghormati Ramadan. Mazhab Maliki membolehkan niat sekali di awal Ramadan untuk sebulan, dan mazhab Hanafi membolehkan berniat sebelum tengah hari. Untuk puasa sunnah, niat boleh dilakukan di siang hari selama belum makan atau minum.</p>
+              </div></div></div>
+            </div>
+            <div class="acc-item">
+              <h3 class="mt-0"><button type="button" class="acc-trigger" aria-expanded="false" aria-controls="faq3" id="faq3-btn">Apakah menggosok gigi membatalkan puasa?<i data-lucide="chevron-down"></i></button></h3>
+              <div class="acc-panel" id="faq3" role="region" aria-labelledby="faq3-btn" aria-hidden="true"><div><div class="acc-panel-inner"><p>Tidak membatalkan selama tidak ada air atau pasta gigi yang tertelan dengan sengaja. Menurut mazhab Syafi&apos;i, bersiwak/menggosok gigi setelah tergelincir matahari (waktu Zuhur) hukumnya makruh, sedangkan sebagian ulama lain tidak memakruhkannya. Agar lebih aman, gosok gigi saat sahur dan setelah berbuka.</p></div></div></div>
+            </div>
+            <div class="acc-item">
+              <h3 class="mt-0"><button type="button" class="acc-trigger" aria-expanded="false" aria-controls="faq4" id="faq4-btn">Apakah perempuan haid boleh berpuasa?<i data-lucide="chevron-down"></i></button></h3>
+              <div class="acc-panel" id="faq4" role="region" aria-labelledby="faq4-btn" aria-hidden="true"><div><div class="acc-panel-inner"><p>Tidak. Perempuan yang sedang haid atau nifas tidak boleh berpuasa, baik puasa wajib maupun sunnah, dan puasanya tidak sah. Jika haid datang di tengah hari saat berpuasa, puasa hari itu batal.</p></div></div></div>
+            </div>
+            <div class="acc-item">
+              <h3 class="mt-0"><button type="button" class="acc-trigger" aria-expanded="false" aria-controls="faq5" id="faq5-btn">Apakah puasa yang ditinggalkan karena haid wajib diganti?<i data-lucide="chevron-down"></i></button></h3>
+              <div class="acc-panel" id="faq5" role="region" aria-labelledby="faq5-btn" aria-hidden="true"><div><div class="acc-panel-inner"><p>Ya. Puasa Ramadan yang ditinggalkan karena haid wajib diqadha setelah suci, sedangkan salat yang ditinggalkan selama haid tidak wajib diqadha (HR. Muslim no. 335). Gunakan menu <a href="#catatan" data-route="catatan">Catatan Qadha</a> untuk mencatatnya.</p></div></div></div>
+            </div>
+            <div class="acc-item">
+              <h3 class="mt-0"><button type="button" class="acc-trigger" aria-expanded="false" aria-controls="faq6" id="faq6-btn">Apakah puasa sunnah boleh dilakukan setiap hari?<i data-lucide="chevron-down"></i></button></h3>
+              <div class="acc-panel" id="faq6" role="region" aria-labelledby="faq6-btn" aria-hidden="true"><div><div class="acc-panel-inner"><p>Tidak dianjurkan. Rasulullah SAW menasihati Abdullah bin Amr agar tidak berpuasa terus-menerus dan menunjukkan bahwa puasa yang paling utama adalah puasa Daud, yaitu sehari berpuasa dan sehari tidak (HR. Bukhari no. 1976; Muslim no. 1159). Selain itu, tetap tidak boleh berpuasa pada hari-hari yang diharamkan.</p></div></div></div>
+            </div>
+            <div class="acc-item">
+              <h3 class="mt-0"><button type="button" class="acc-trigger" aria-expanded="false" aria-controls="faq7" id="faq7-btn">Apakah masih boleh berpuasa sunnah jika memiliki utang puasa Ramadan?<i data-lucide="chevron-down"></i></button></h3>
+              <div class="acc-panel" id="faq7" role="region" aria-labelledby="faq7-btn" aria-hidden="true"><div><div class="acc-panel-inner">
+                <p>Ulama berbeda pendapat. Jumhur ulama membolehkan puasa sunnah sebelum qadha selama waktu qadha masih lapang (sebelum Ramadan berikutnya), dengan dalil Aisyah r.a. yang mengqadha puasanya di bulan Sya&apos;ban (HR. Bukhari no. 1950; Muslim no. 1146). Sebagian ulama mazhab Hanbali berpendapat puasa sunnah tidak sah sebelum utang puasa Ramadan dilunasi.</p>
+                <p>Untuk puasa enam hari Syawal, sebagian ulama menganjurkan mendahulukan qadha agar sesuai dengan lafaz hadis &ldquo;berpuasa Ramadan kemudian mengikutinya dengan enam hari Syawal&rdquo; (HR. Muslim no. 1164). Mendahulukan qadha adalah sikap yang lebih hati-hati.</p>
+              </div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PENGINGAT ================= -->
+    <section class="page" id="pengingat" aria-labelledby="pengingatTitle">
+      <header class="page-hero">
+        <div class="container">
+          <span class="eyebrow"><i data-lucide="bell"></i>Fitur</span>
+          <h1 id="pengingatTitle">Pengingat Puasa</h1>
+          <p>Atur pengingat sahur, berbuka, Senin–Kamis, Ayyamul Bidh, Arafah, Asyura, dan jadwal qadha.</p>
+        </div>
+      </header>
+      <div class="container">
+        <div class="note" style="margin-bottom: 24px">
+          <i data-lucide="alert-triangle"></i>
+          <p><strong>Penting:</strong> Pengingat hanya berjalan <strong>selama halaman Sahabat Puasa terbuka</strong> di browser (boleh di tab latar). Jika browser atau tab ditutup, pengingat tidak akan muncul. Notifikasi sistem memerlukan izin dan dukungan browser; jika tidak tersedia, pengingat tampil di dalam halaman. Waktu sahur dan berbuka diisi manual &mdash; sesuaikan dengan jadwal imsakiyah resmi di daerah Anda.</p>
+        </div>
+        <div class="tracker-grid">
+          <article class="card card-static">
+            <h2>Buat Pengingat</h2>
+            <form id="reminderForm" class="stack" novalidate>
+              <div class="field">
+                <label for="remType">Jenis pengingat</label>
+                <select id="remType" class="input">
+                  <option value="sahur">Sahur (setiap hari)</option>
+                  <option value="berbuka">Berbuka (setiap hari)</option>
+                  <option value="seninkamis">Puasa Senin &amp; Kamis</option>
+                  <option value="bidh">Ayyamul Bidh</option>
+                  <option value="arafah">Puasa Arafah</option>
+                  <option value="asyura">Puasa Asyura</option>
+                  <option value="qadha">Jadwal Qadha</option>
+                  <option value="tanggal">Tanggal tertentu</option>
+                </select>
+                <small id="remHint"></small>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="remTime">Waktu</label>
+                  <input type="time" id="remTime" class="input" required>
+                </div>
+                <div class="field" id="remDateField" hidden>
+                  <label for="remDate">Tanggal</label>
+                  <input type="date" id="remDate" class="input">
+                </div>
+              </div>
+              <p class="field-error" id="remError" role="alert"></p>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary"><i data-lucide="bell-plus"></i>Simpan pengingat</button>
+                <button type="button" class="btn btn-outline" id="remTest"><i data-lucide="bell-ring"></i>Uji pengingat</button>
+              </div>
+            </form>
+          </article>
+          <article class="card card-static">
+            <h2>Izin Notifikasi</h2>
+            <p class="perm-status"><i data-lucide="shield"></i><span id="permStatus">—</span></p>
+            <button type="button" class="btn btn-gold" id="permBtn" style="align-self:flex-start"><i data-lucide="bell"></i>Izinkan notifikasi browser</button>
+            <h3 style="margin-top: 12px">Daftar Pengingat</h3>
+            <ul class="item-list" id="reminderList"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>SAHABAT PUASA</h2>
+          <p>Website edukasi ibadah puasa untuk membantu umat Islam memahami, merencanakan, dan menjalankan puasa dengan lebih baik.</p>
+          <p class="muted" style="color: var(--sage)">Materi bersifat edukatif. Untuk persoalan fikih tertentu, silakan berkonsultasi dengan ulama atau lembaga keagamaan setempat.</p>
+        </div>
+        <div>
+          <h2>Sumber Rujukan</h2>
+          <ul>
+            <li>Al-Qur&apos;an dan Terjemahannya, Kementerian Agama RI (quran.kemenag.go.id)</li>
+            <li>Shahih al-Bukhari</li>
+            <li>Shahih Muslim</li>
+            <li>Sunan Abu Dawud, Sunan At-Tirmidzi, Sunan An-Nasa&apos;i</li>
+            <li>Kementerian Agama Republik Indonesia</li>
+            <li>NU Online (nu.or.id)</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Tentang Kalender</h2>
+          <ul>
+            <li>Tanggal Hijriah dihitung di perangkat dengan kalender Umm al-Qura bawaan browser (cadangan: algoritma tabular).</li>
+            <li>Penetapan resmi awal bulan di Indonesia melalui sidang isbat Kementerian Agama RI.</li>
+            <li>Data pribadi hanya tersimpan di perangkat Anda.</li>
+          </ul>
+        </div>
+      </div>
+      <!-- IDENTITAS PEMBUAT WEBSITE -->
+      <div class="identitas-pembuat">
+        <p>Nama: Zahra Erina Faizah</p>
+        <p>NIM: 26-176</p>
+        <p>Program Studi: Teknik Informatika</p>
+      </div>
+      <div class="footer-bottom">&copy; <span id="year">2026</span> Sahabat Puasa. Dibuat dengan niat berbagi ilmu.</div>
+    </div>
+  </footer>
+
+  <!-- ================= DIALOG / MODAL ================= -->
+  <dialog id="dayModal" aria-labelledby="dayModalTitle">
+    <div class="dialog-head">
+      <h2 id="dayModalTitle">Detail tanggal</h2>
+      <p id="dayModalHijri"></p>
+      <button type="button" class="dialog-close" data-close-dialog aria-label="Tutup"><i data-lucide="x"></i></button>
+    </div>
+    <div class="dialog-body" id="dayModalBody"></div>
+    <div class="dialog-foot">
+      <button type="button" class="btn btn-outline" id="dayQadhaBtn">Jadwalkan qadha di tanggal ini</button>
+      <button type="button" class="btn btn-primary" data-close-dialog>Tutup</button>
+    </div>
+  </dialog>
+
+  <dialog id="editModal" aria-labelledby="editModalTitle">
+    <form id="editForm" novalidate>
+      <div class="dialog-head">
+        <h2 id="editModalTitle">Edit Riwayat Qadha</h2>
+        <p>Perbarui tanggal atau catatan</p>
+        <button type="button" class="dialog-close" data-close-dialog aria-label="Tutup"><i data-lucide="x"></i></button>
+      </div>
+      <div class="dialog-body">
+        <div class="field">
+          <label for="editDate">Tanggal pelaksanaan</label>
+          <input type="date" id="editDate" class="input" required>
+        </div>
+        <div class="field">
+          <label for="editNote">Catatan (opsional)</label>
+          <input type="text" id="editNote" class="input" maxlength="80">
+        </div>
+        <p class="field-error" id="editError" role="alert"></p>
+      </div>
+      <div class="dialog-foot">
+        <button type="button" class="btn btn-outline" data-close-dialog>Batal</button>
+        <button type="submit" class="btn btn-primary">Simpan perubahan</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="confirmModal" aria-labelledby="confirmTitle">
+    <div class="dialog-head">
+      <h2 id="confirmTitle">Konfirmasi</h2>
+      <button type="button" class="dialog-close" data-close-dialog aria-label="Tutup"><i data-lucide="x"></i></button>
+    </div>
+    <div class="dialog-body"><p id="confirmMessage"></p></div>
+    <div class="dialog-foot">
+      <button type="button" class="btn btn-outline" data-close-dialog>Batal</button>
+      <button type="button" class="btn btn-danger" id="confirmOk">Ya, lanjutkan</button>
+    </div>
+  </dialog>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
